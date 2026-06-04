@@ -1,0 +1,6 @@
+# 术语 / 人名表：每行一条，格式 `English => 期望中文`
+# 转写 prompt 和翻译两处都会用到，保证整篇译法一致。
+# 以 # 开头的行会被忽略。示例：
+# OpenAI => OpenAI
+# Whisper => Whisper
+# transformer => Transformer
